@@ -1,41 +1,5 @@
-clinica_dental/
-├── public/
-│   ├── index.php             <-- PUNTO DE ENTRADA ÚNICO (Front Controller)
-│   ├── css/
-│   │   └── style.css
-│   ├── js/
-│   │   └── main.js
-│   ├── images/
-│   │   ├── logo.png
-│   │   └── avatars/
-│   └── .htaccess             <-- Para URLs amigables (opcional pero recomendado)
-│
-├── src/
-│   ├── core/
-│   │   ├── database.php      <-- Lógica de conexión a la BBDD
-│   │   └── functions.php     <-- Funciones globales (ej. sanitizar datos)
-│   │
-│   ├── includes/
-│   │   ├── header.php        <-- Parte superior del HTML (doctype, head, inicio body)
-│   │   ├── footer.php        <-- Parte inferior del HTML (scripts, cierre body/html)
-│   │   └── sidebar.php       <-- El menú de navegación que creamos
-│   │
-│   └── views/
-│       ├── inicio.php
-│       ├── pacientes.php
-│       ├── historial_clinico.php
-│       ├── tratamientos.php
-│       ├── lista_precios.php
-│       ├── notificaciones.php
-│       ├── insumos.php
-│       ├── configuracion.php
-│       └── 404.php           <-- Página para errores
-│
-└── config/
-    └── config.php            <-- Credenciales de BBDD, claves API, etc.
+# Explicación Detallada de Cada Parte
 
-
-Explicación Detallada de Cada Parte
 1. Carpeta Raíz (clinica_dental/)
 Es la carpeta principal que contiene todo tu proyecto. No se expone directamente a la web.
 
